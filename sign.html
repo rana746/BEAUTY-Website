@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <title>Sign in</title>
+    <style>
+      body {
+        display: block;
+        justify-content: center; /* Centers horizontally */
+        align-items: center; /* Centers vertically */
+        height: 100vh; /* Ensures the body takes the full viewport height */
+        margin: 0;
+        padding: 0; /* Removes default body margin */
+        box-sizing: border-box;
+        overflow-x: hidden;
+      }
+      .beauty {
+        text-align: center;
+        /* display: flex;
+        justify-content: center;*/
+        padding: 40px;
+      }
+      .container {
+        /* justify-content: center; */
+        border: 1px solid #f6f6f6;
+        padding: 30px;
+        width: 100%;
+        max-width: 380px;
+        border-radius: 10px;
+        align-items: center;
+        box-shadow: 0px 10px 34px -15px rgba(0, 0, 0, 0.24);
+      }
+      label {
+        display: block;
+        padding: 10px 0 5px 0;
+        font-size: 1.2em;
+      }
+      .btn {
+        width: 100%;
+        border-radius: 40px;
+        padding: 10px;
+        font-size: 1.1em;
+        text-align: center;
+        margin-top: 10px;
+        margin-bottom: 20px;
+      }
+      p {
+        font-size: 0.8em;
+        width: fit-content;
+      }
+      .form-control {
+        width: 100%;
+        align-items: center;
+        border-radius: 40px;
+        padding: 10px;
+      }
+
+      .error {
+        color: red;
+      }
+      .no-shadow {
+        box-shadow: none !important;
+      }
+
+      input::placeholder {
+        color: black;
+        font-size: 18px;
+        padding-left: 10px;
+      }
+
+      /* Vendor prefixes for older browsers */
+      input::-webkit-input-placeholder {
+        color: black;
+      }
+      input:-ms-input-placeholder {
+        color: black;
+      }
+      input::-ms-input-placeholder {
+        color: black;
+      }
+
+      @media (max-width: 768px) {
+        body {
+          height: auto;
+          padding: 20px;
+        }
+        .container {
+          padding: 20px;
+          width: 100%;
+        }
+        .btn,
+        .form-control {
+          width: 100%;
+        }
+        p {
+          font-size: 0.8em;
+        }
+        .btn {
+          font-size: 1em;
+          padding: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="beauty">
+      <a href="#index.html" style="text-decoration: none; color: black"
+        ><h1>B E A U T Y</h1></a
+      >
+    </div>
+    <div class="container">
+      <form id="myform">
+        <label for="email"> Email</label>
+        <input
+          class="form-control no-shadow"
+          type="email"
+          placeholder="Email"
+          style="display: flex; justify-content: center"
+        />
+        <p id="emailError" class="error"></p>
+        <label for="password">Password</label>
+        <input
+          class="form-control no-shadow"
+          type="password"
+          placeholder="Password"
+          autocomplete=""
+        />
+        <p id="passwordError" class="error"></p>
+        <br />
+
+        <a
+          href="#"
+          id="btn"
+          type="submit"
+          value="Submit"
+          class="btn btn-light"
+          style="margin: 15px 0"
+          >Continue</a
+        >
+      </form>
+      <p style="margin-top: 10px">
+        By signing in, you agree to BEAUTY'S
+        <a href="#">Conditions of Use</a><br />
+        and <a href="#">Privacy Notice</a> .
+      </p>
+      <div>
+        <p style="display: flex; justify-content: center; color: gray">
+          You Don't Have Account?
+        </p>
+        <a type="button" class="btn btn-dark" href="#">Sign Up</a>
+      </div>
+    </div>
+  </body>
+  <script>
+    const btn = document.getElementById("btn");
+
+    btn.addEventListener("click", () => {
+      const inputs = document.querySelectorAll("input");
+      const error = document.querySelector(".error");
+      let allFilled = true;
+      for (const input of inputs) {
+        if (input.value.trim() === "") {
+          allFilled = false;
+        }
+      }
+
+      if (!allFilled) {
+        error.textContent = "Please Fill All Fields";
+        error.style.color = "red";
+      } else {
+        error.textContent = "";
+        window.location.href = "home.html";
+      }
+    });
+
+    ///define REgx//
+    // document.getElementById("myForm").addEventListener("submit", () => {
+    //   const email = document.querySelector("email").value;
+    //   const password = document.querySelector("password").value;
+    //   const emailRegex = /^[^\s@]+@[^\s@]+.[^\s@]+$/;
+    //   const passwordRegex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
+
+    //   if (!emailRegex.text(email)) {
+    //     document.getElementById("emailError").innerText =
+    //       "Please enter a valid Email";
+    //   } else {
+    //     document.getElementById("emailError").innerText = "";
+    //   }
+
+    //   if (!passwordRegex.text(password)) {
+    //     document.getElementById("passwordError").innerText =
+    //       "Password must be at least 8 characters, including 1 letter and 1 number.";
+    //   } else {
+    //     document.getElementById("passwordError").innerText = "";
+    //   }
+    // });
+
+    // const btn = document.getElementById("btn").addEventListener("click", () => {
+    //   console.log(123);
+
+    //   const inputs = document.querySelectorAll("input");
+    //   const error = document.querySelector(".error");
+
+    //   let allFilled = true;
+    //   for (const input of inputs) {
+    //     if (input.value.trim() === "") {
+    //       allFilled = false;
+    //     }
+    //   }
+
+    //   if (!allFilled) {
+    //     error.textContent = "Please Fill All Fields";
+    //     error.style.color = "red";
+    //   } else {
+    //     error.textContent = "";
+    //     window.location.href = "home.html";
+    //   }
+    // });
+
+    // document.querySelectorAll("input").addEventListener("submit", function (e) {
+    //   e.preventDefault();
+    //   const email = document.querySelector("").value;
+    //   const password = document.querySelector("").value;
+
+    //   //define regex//
+    //   const emailRegex = /^[^\s@]+@[^\s@]+.[^\s@]+$/;
+    //   const passwordRegex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
+
+    //   if (!emailRegex.text(email)) {
+    //     document.getElementById("emailError").innerText =
+    //       "Please enter a valid Email";
+    //   } else {
+    //     document.getElementById("emailError").innerText = "";
+    //   }
+
+    //   if (!passwordRegex.text(password)) {
+    //     document.getElementById("passwordError").innerText =
+    //       "Password must be at least 8 characters, including 1 letter and 1 number.";
+    //   } else {
+    //     document.getElementById("passwordError").innerText = "";
+    //   }
+    // });
+
+    // const btn = document.getElementById("btn");
+
+    // btn.addEventListener("click", () => {
+    //   const inputs = document.querySelectorAll("input");
+    //   const para = document.querySelector(".error");
+    //   let allFilled = true;
+
+    //   for (const input of inputs) {
+    //     if (input.value.trim() === "") {
+    //       allFilled = false;
+    //     }
+    //   }
+    // });
+  </script>
+</html>

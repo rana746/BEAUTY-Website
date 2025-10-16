@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <title>Register</title>
+    <style>
+      body {
+        display: block;
+        justify-content: center; /* Centers horizontally */
+        align-items: center; /* Centers vertically */
+        height: 100vh; /* Ensures the body takes the full viewport height */
+        margin: 0;
+        padding: 0; /* Removes default body margin */
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+      }
+
+      .beauty {
+        text-align: center;
+        padding: 40px;
+      }
+      .container {
+        display: block;
+        justify-content: center;
+        border: 1px solid #f6f6f6;
+        padding: 30px;
+        width: 100%;
+        max-width: 380px;
+        border-radius: 10px;
+        align-items: center;
+        box-shadow: 0px 10px 34px -15px rgba(0, 0, 0, 0.24);
+      }
+      label {
+        display: flex;
+        padding: 10px 0 5px 0;
+        font-size: 1.2em;
+      }
+      .form-control {
+        width: 100%;
+        border-radius: 40px;
+        padding: 10px;
+        align-items: center;
+      }
+      .btn {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        margin: 20px 0 20px 0;
+        border-radius: 40px;
+        padding: 10px;
+        font-size: 1.1em;
+      }
+      p {
+        font-size: 0.8em;
+      }
+
+      input::placeholder {
+        color: black;
+        font-size: 18px;
+        padding-left: 10px;
+      }
+      @media (max-width: 768px) {
+        body {
+          height: auto;
+          padding: 20px;
+        }
+        .container {
+          width: 100%;
+          padding: 20px;
+        }
+
+        .form-control,
+        .btn {
+          width: 100%;
+        }
+        p {
+          font-size: 0.8em;
+        }
+        .btn {
+          font-size: 1em;
+          padding: 12px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="beauty">
+      <a href="index.html" style="text-decoration: none; color: black"
+        ><h1>B E A U T Y</h1></a
+      >
+    </div>
+    <div class="container">
+      <div>
+        <form id="myform">
+          <label for="name">Your Name </label>
+          <input
+            type="text"
+            class="form-control"
+            id="name"
+            placeholder="Your Name "
+            autocomplete="name"
+          />
+          <p class="error"></p>
+
+          <label for="email">Email </label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            placeholder="Email"
+            autocomplete="email"
+          />
+          <p class="error"></p>
+
+          <label for="password">Password </label>
+          <input
+            type="password"
+            id="password"
+            class="form-control"
+            placeholder="Password"
+            autocomplete="new-password"
+          />
+          <p class="error"></p>
+
+          <label for="password">Re-enter password </label>
+          <input
+            type="password"
+            class="form-control"
+            placeholder="Re-enter password"
+            autocomplete="new-password"
+            id="Re-enter password"
+          />
+          <p class="error"></p>
+          <a type="button" class="btn btn-success" id="btn">Verify</a>
+        </form>
+      </div>
+      <div>
+        <p style="color: gray">
+          Already have an account?
+          <a href="sign.html" style="text-decoration: none"> Sign in</a>
+        </p>
+        <p>
+          By creating an account, you agree to BEAUTY'S
+          <a href="#">Conditions of Use</a>
+          and <a href="#">Privacy Notice</a> .
+        </p>
+      </div>
+    </div>
+  </body>
+
+  <script>
+    // const btn = document.getElementById("btn");
+
+    // btn.addEventListener("click", () => {
+    //   const inputs = document.querySelectorAll("input");
+    //   const para = document.querySelector(".error");
+    //   let allFilled = true;
+
+    // for (const input of inputs) {
+    //   if (input.value.trim() === "") {
+    //     allFilled = false;
+    //   }
+    // }
+
+    // for (let i = 0; i < inputs.length; i++) {
+    //   const input = inputs[i];
+    //   if (input.value.trim() === "") {
+    //     allFilled = false;
+    //   }
+    // }
+
+    // inputs.forEach(function (input) {
+    //   if (input.value.trim() === "") {
+    //     allFilled = false;
+    //   }
+    // });
+
+    //   if (!allFilled) {
+    //     para.textContent = "Please Fill All Fields";
+    //     para.style.color = "red";
+    //   } else {
+    //     para.textContent = "";
+    //     window.location.href = "sign.html";
+    //   }
+    // });
+  </script>
+</html>

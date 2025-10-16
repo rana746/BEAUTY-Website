@@ -1,0 +1,536 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900");
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* borderbox->make size of child element in parent box not out*/
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+header {
+  background-color: white;
+  z-index: 999;
+  /* width: 100%; */
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  flex: 1;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0px;
+}
+
+.logo {
+  text-decoration: none;
+  cursor: pointer;
+  color: black;
+  font-size: 2.5em;
+  font-weight: initial;
+  /* letter-spacing: 2; */
+}
+
+.sign {
+  padding-left: 600px;
+  text-decoration: none;
+  cursor: pointer;
+  color: black;
+  /* padding-top: 15px; */
+}
+
+.heart,
+.cart {
+  padding: 20px;
+  cursor: pointer;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-around;
+  flex: 1;
+  flex-wrap: wrap;
+  background-color: white;
+  position: sticky;
+  top: 0px;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+  font-size: 15px;
+  margin-bottom: 10px;
+  background-color: white;
+  position: sticky;
+  top: 0px;
+}
+
+.sec1 {
+  background-image: url(imgs/93acd7234cd6e1aab7da476cc36d355f6ffe1726.jpg);
+  background-size: cover;
+  background-position: right;
+  background-attachment: fixed;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.img1 {
+  /* height: 100vh; */
+  /* Full viewport height */
+  /* width: 100vw; */
+  /* max-width: 100%; */
+  /* height: auto; */
+  max-width: 100%;
+  height: auto;
+}
+
+.sec2 h2 {
+  padding: 3rem 0 0 3rem;
+  font-weight: bold;
+  overflow-y: hidden;
+}
+
+.sec2p {
+  display: flex;
+  justify-content: flex-start;
+  padding: 10px 0 10px 50px;
+  font-size: 20px;
+}
+
+.sec2 .card {
+  min-height: auto;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border: none;
+  flex-wrap: nowrap;
+  /* Prevent wrapping to keep all cards in the same line */
+  overflow-x: auto;
+  /* Enable horizontal scrolling */
+  gap: 20px;
+  flex: 0 0 auto;
+  /* Prevent cards from shrinking */
+}
+
+.sec2 .card-img-top {
+  height: 300px;
+
+  object-fit: cover;
+  /* Ensures the image covers the space without distortion */
+}
+
+.sec2 .card-body {
+  flex: 1;
+  /* Ensure body takes up remaining space */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sec2 .card p {
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.sec3 h2 {
+  padding: 3rem 0 0 3rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.sec3p {
+  display: flex;
+  justify-content: flex-start;
+  padding: 10px 0 10px 50px;
+  font-size: 20px;
+  cursor: pointer;
+}
+.sec3 .card {
+  width: 100%;
+  /* Ensure the card takes full width */
+  border-radius: 0;
+  /* Remove border radius if needed */
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.sec3 .card-img3 {
+  height: 50%;
+  /* Full viewport height */
+  width: 100%;
+  cursor: pointer;
+}
+
+.sec3 .card p,
+h1 {
+  font-weight: bold;
+  font-size: 30px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.sec3 .card .btn {
+  padding: 15px;
+  margin: 15px;
+  border-radius: 0;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  -ms-border-radius: 0;
+  -o-border-radius: 0;
+}
+
+.sec4 h2 {
+  padding: 3rem 0 0 3rem;
+  font-weight: bold;
+  overflow-y: hidden;
+}
+
+.sec4p {
+  display: flex;
+  justify-content: flex-start;
+  padding: 10px 0 10px 50px;
+  font-size: 20px;
+}
+.card-container {
+  display: flex;
+  flex-wrap: nowrap;
+  /* Prevent wrapping to keep all cards in the same line */
+  overflow-x: auto;
+  /* Enable horizontal scrolling */
+  gap: 20px;
+  /* Space between cards */
+  padding: 10px;
+  /* Padding around the scroll container */
+}
+
+.sec4 .card {
+  max-width: 400px;
+  /* Set a minimum width for each card */
+  flex: 0 0 auto;
+  /* Prevent cards from shrinking */
+  border: none;
+  /* Optional: Remove border for a cleaner look */
+  transition: transform 0.3s ease;
+}
+
+.sec4 .card:hover {
+  transform: scale(1.05);
+  /* Slight zoom effect on hover */
+}
+
+.sec4 a {
+  color: black;
+}
+
+.sec4 h3,
+a {
+  display: flex;
+  justify-content: center;
+  overflow-y: hidden;
+}
+
+.sec5 {
+  background-color: rgb(255, 224, 195);
+}
+
+.sec5 h2,
+p {
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+  overflow-y: hidden;
+}
+
+.sec5 h2 {
+  padding-top: 40px;
+  overflow-y: hidden;
+}
+
+.sec5 .card-container {
+  display: flex;
+  justify-content: center;
+  /* Space between each card */
+  gap: 15px;
+  /* Optional: Additional gap between cards */
+  background-color: rgb(255, 224, 195);
+}
+
+.sec5 .card {
+  min-height: auto;
+  height: auto;
+  width: 22%;
+  flex: 0 0 15%;
+  border: none;
+  background-color: rgb(255, 224, 195);
+  border-radius: 0;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  -ms-border-radius: 0;
+  -o-border-radius: 0;
+}
+
+.sec5 .card img {
+  height: 300px;
+  /* Set a fixed height for the images */
+  /* Ensures the images cover the card area */
+  cursor: pointer;
+}
+
+.sec5 .card a {
+  font-size: 1rem;
+  /* Adjust the title font size */
+  text-align: center;
+  /* Center the text */
+  background-color: rgb(255, 224, 195);
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  color: black;
+}
+
+.sec5 a {
+  background-color: rgb(255, 224, 195);
+}
+
+footer {
+  background-color: rgb(22, 21, 21);
+  color: white;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.col-4 {
+  background-color: rgb(22, 21, 21);
+}
+
+footer .form-control {
+  border-color: rgb(143, 143, 143);
+  padding: 8px;
+  margin: 10px 0;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.foot {
+  font-size: 0.7em;
+  display: flex;
+  justify-content: start;
+  flex-wrap: wrap;
+}
+
+footer p {
+  font-size: 0.65em;
+  display: flex;
+  justify-content: start;
+  /* width: fit-content; */
+  cursor: pointer;
+}
+.col-4 {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+#beut {
+  display: flex;
+  justify-content: center;
+  letter-spacing: 20px;
+  /* align-items:flex-end ; */
+  position: absolute;
+  bottom: 0px;
+  /* position:absolute ; */
+  /* width: fit-content; */
+  overflow-y: hidden;
+}
+#logo-img {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  cursor: pointer;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  display: block;
+  margin-left: 40px;
+}
+
+#icons {
+  letter-spacing: 15px;
+  font-size: 1.3em;
+  margin-top: 10px;
+  cursor: pointer;
+}
+#last {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+#last a {
+  text-decoration: none;
+  color: white;
+}
+
+footer h5 {
+  cursor: pointer;
+  overflow-y: hidden;
+}
+
+/**/
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+/**/
+
+@media all and (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center; /* Center content on smaller screens */
+  }
+
+  .col-4 {
+    width: 100%; /* Make columns full-width on tablets and smaller */
+    text-align: center;
+  }
+
+  #last {
+    flex-direction: column; /* Stack links and icons vertically */
+    align-items: center;
+  }
+
+  #logo-img {
+    max-width: 200px;
+    margin-left: 0; /* Center logo on smaller screens */
+    margin-bottom: 20px; /* Add space below logo */
+  }
+
+  #icons {
+    margin-top: 20px;
+    font-size: 1.5em; /* Slightly larger icons for smaller screens */
+  }
+}
+
+@media all and (max-width: 768px) {
+  .sec5 .card {
+    flex: 0 0 45%; /* For tablets */
+  }
+}
+
+@media all and (max-width: 600px) {
+  .sec5 .card {
+    flex: 0 0 100%; /* Full width for mobile */
+  }
+
+  footer {
+    padding: 20px; /* Reduce padding for small screens */
+  }
+
+  .form-control {
+    width: 90%; /* Make form input a bit smaller for small screens */
+  }
+
+  #last {
+    gap: 10px; /* Reduce gap between links and icons */
+  }
+
+  #icons {
+    font-size: 1.2em; /* Smaller icons for mobile */
+  }
+
+  .foot {
+    font-size: 0.8em;
+    justify-content: center; /* Center align the text */
+  }
+
+  #logo-img {
+    max-width: 150px;
+    margin-left: 0;
+    margin-bottom: 20px;
+  }
+}
+
+@media all and (max-width: 600px) {
+  .sec2,
+  .sec5 {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+/* Mobile devices */
+@media all and (max-width: 600px) {
+  /* Adjust layout for mobile */
+  .navigation {
+    flex-direction: column;
+  }
+
+  .sec2 .card,
+  .sec5 .card {
+    width: 100%;
+    height: auto;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Tablets */
+@media all and (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+  }
+
+  .sec2 .card,
+  .sec5 .card {
+    width: 100%;
+  }
+}
+
+/* Small desktops */
+@media all and (max-width: 1024px) {
+  .sec2 .card {
+    width: 48%;
+  }
+}
+
+/* Large desktops */
+@media all and (max-width: 1300px) {
+  /* Specific styling for large screens */
+  .sec5 .card {
+    width: 22%;
+  }
+}
